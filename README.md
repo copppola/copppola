@@ -1,6 +1,6 @@
 <h1 align="center">Hola 👋, soy Daniel Coppola</h1>
 
-- Aspirante a **DevOps Engineer**
+- **DevOps Engineer**
 - Certificado **AZ-900** y **AZ-104**
 - Proyecto destacado: [Azure DevOps – AKS + Terraform + CI/CD](https://github.com/copppola/azure-devops-website)
 
